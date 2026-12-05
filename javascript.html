@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+function display(callback,b){
+    console.log("display function called")
+    callback(b);
+}
+display(function show(b){
+    console.log("Hii "+b)
+},9)
+
+// synchronous function
+console.log("program start")
+function show(){
+    console.log("Hii")
+}
+function display(callback){
+    comsole.log("display funtion called")
+    callback();
+}
+display(show)
+console.log("program end")
+
+
+// asynchronous function
+console.log("program start")
+setTimeout(()=>{
+    console.log("Hello")
+},5000)
+console.log("program end")
+
+
+// Array function
+console.log("program start")
+const roll_number=[1,2,3,4,5,6,7,8,9,10]
+roll_number.forEach((r)=>{console.log(r)})
+console.log("program end")
+
+
+
+
+
+</script>
+</body>
+</html>
